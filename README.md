@@ -155,7 +155,7 @@ FittsLine   →  reused by both experiments (self-animating SVG overlay)
 
 ## 👨‍💻 Author
 
-**Taha Asif**
+**M.Dawood Siddiqui**
 HCI Lab Assignment 
 
 ---
